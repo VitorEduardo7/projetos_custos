@@ -1,17 +1,19 @@
 import './App.css';
-import HelloWorld from './components/HelloWorld';
-import Frase from './components/Frase';
-import DigaMeuNome from './components/DigaMeuNome';
+import Evento from './components/Evento';
+import Formulario from './components/Formulario';
+
 
 
 function App() {
+
+
   return (
     <div className="App">
-      <h1> Meu app react</h1>
-      <HelloWorld />
-      <Frase />
-      <DigaMeuNome nome="Vitor" />
-
+      <h1> Testando Eventos</h1>
+      <Evento numero="1"/>
+      <Evento numero="2"/>
+      <Evento numero="3"/>
+      <Formulario/>
     </div>
   );
 }
